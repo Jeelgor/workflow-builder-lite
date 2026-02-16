@@ -15,7 +15,7 @@
 **Step 1** — Clone the repository
 
 ```
-git clone https://github.com/Jeelgor/workflow-builder-lite-server.git
+git clone https://github.com/Jeelgor/workflow-builder-lite
 ```
 
 **Step 2** — Install dependencies
