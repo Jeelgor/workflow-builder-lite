@@ -1,4 +1,4 @@
-# Workflow Builder Lite Backend
+# Workflow Builder Lite Frontend
 
 ## 1. What is implemented
 
